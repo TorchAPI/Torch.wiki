@@ -16,4 +16,4 @@
 
 ## Documentation
 * All types and members not marked **private** or **internal** should have XML documentation using the `/// <summary>` tag.
-    * Interface implementations and overridden methods should use the `/// <inheritdoc />` tag unless the summary needs to be changed.
+    * Interface implementations and overridden methods should use the `/// <inheritdoc />` tag unless the summary needs to be changed from the base/interface summary.
