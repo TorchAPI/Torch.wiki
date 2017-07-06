@@ -3,7 +3,7 @@
     * Prefix interfaces with "**I**"
     * Suffix delegates with "**Del**"
 * Methods: **PascalCase**
-    * Method names should generally use verbs in the infinitive tense, for example `GetValue()` or `OpenFile()`. Callbacks and event methods should use present continuous (-ing) or past tense depending on the context.
+    * Method names should generally use verbs in the infinitive tense, for example `GetValue()` or `OpenFile()`. Callbacks and events should use present continuous (-ing) or past tense depending on the context.
 * Non-Private Members: **PascalCase**
 * Private Members: **_camelCase**
 
